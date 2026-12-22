@@ -1,0 +1,5 @@
+customer_id,name,email,status
+C001,Asha Patel,asha@example.com,active
+C002,Ben Smith,ben@example.com,active
+C003,Chen Wei,not-an-email,pending
+C003,Chen Wei,chen@example.com,pending
